@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Jersey Shop</title>
+    <link rel="stylesheet" href="jersey.css">
+    <script src="jersey.js" defer></script>
+
+
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <div class="header">
+        <div class="top-right-box" id="topRight">
+            <a class="top-btn" href="#login" onclick="showPage('login')">Log in</a>
+
+            <a href="#profile" onclick="showPage('profile')">
+                <img class="icon-btn" src="https://cdn-icons-png.flaticon.com/512/9094/9094152.png">
+            </a>
+
+            <a href="#cart">
+                <img class="icon-btn" src="https://cdn-icons-png.flaticon.com/512/3081/3081840.png">
+            </a>
+        </div>
+
+        <img class="logo" src="https://cdn-icons-png.flaticon.com/512/891/891419.png">
+        <div class="title">JERSEY JUNCTION</div>
+        <div class="subtitle">Football Jersey</div>
+    </div>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <div class="active" onclick="showPage('home', this)">HOME</div>
+        <div onclick="showPage('shop', this)">SHOP</div>
+        <div onclick="showPage('about', this)">ABOUT</div>
+        <div onclick="showPage('faq', this)">FAQ</div>
+        <div onclick="showPage('contact', this)">CONTACT</div>
+    </nav>
+
+    <!-- HOME PAGE -->
+    <section id="home">
+
+        <div class="slider">
+            <div class="slides" id="slideBox">
+                <img src="https://assets.goal.com/images/v3/blt7a5a42435c6ddc7a/1662efbbe2ee1057ac018d1ef49cfab4d721d3c4.jpg">
+                <img src="https://cdn.wallpapersafari.com/77/31/mndK6W.jpg">
+                <img src="https://assets.goal.com/images/v3/blt16e45207915cc4a6/GOAL%20-%20Multiple%20Images%20-%202%20Split%20-%20Facebook%20(58).jpg">
+                <img src="https://images.alphacoders.com/132/thumb-1920-1327049.jpeg">
+                <img src="https://wallpapers.com/images/hd/psg-football-player-neymar-4k-q3hgv8mvocu3x1v8.jpg">
+                <img src="https://wallpapercave.com/wp/wp9275716.jpg">
+                <img src="https://4kwallpapers.com/images/wallpapers/lionel-messi-soccer-3840x2160-9789.jpeg">
+            </div>
+
+            <div class="arrow left" onclick="prevSlide()">❮</div>
+            <div class="arrow right" onclick="nextSlide()">❯</div>
+        </div>
+
+        <!-- SOCIAL ICONS BOTTOM RIGHT -->
+        <div class="social-icons">
+            <a href="https://facebook.com" target="_blank">
+                <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png">
+            </a>
+            <a href="https://instagram.com" target="_blank">
+                <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png">
+            </a>
+            <a href="https://twitter.com" target="_blank">
+                <img src="https://cdn-icons-png.flaticon.com/512/3256/3256013.png">
+            </a>
+        </div>
+
+    </section>
+
+    <!-- SHOP PAGE -->
+    <section id="shop">
+        <h2>Shop Football Jerseys</h2>
+
+        <div class="product-grid">
+
+            <div class="product-box">
+                <img src="https://www.copycatz.in/wp-content/uploads/2024/07/real-madrid-home-full-sleeve-2024-25-season.webp">
+                <div class="product-name">Real Madrid Home Jersey</div>
+                <div class="product-price">₹999</div>
+                <a href="https://us.shop.realmadrid.com/en-gb/product/rmcfmz0919-mens-home-authentic-jersey-25-26-white" class="buy-btn">Buy Now</a>
+                <button class="cart-btn">Add to Cart</button>
+
+            </div>
+
+            <div class="product-box">
+                <img src="https://i0.wp.com/www.copycatz.in/wp-content/uploads/2024/06/bayern-home-2024-25-Euro-jersey.webp?fit=1946%2C1946&ssl=1">
+                <div class="product-name">Bayern Munich Home Jersey</div>
+                <div class="product-price">₹1099</div>
+                <a href="https://msretro.com/checkouts/cn/hWN6ADY0FrccNP516hzxl1RU/en-in?_r=AQABOBqYBxvoqdBBaOesfpVBOp7vRSuZi7sZ627IzVLIGhA" class="buy-btn">Buy Now</a>
+                <button class="cart-btn">Add to Cart</button>
+
+            </div>
+
+            <div class="product-box">
+                <img src="https://futballgear.in/wp-content/uploads/2024/07/c5b5ca1a-scaled.jpg">
+                <div class="product-name">Manchester United Away Jersey</div>
+                <div class="product-price">₹999</div>
+                <a href="https://msretro.com/checkouts/cn/hWN6ADY0FrccNP516hzxl1RU/en-in?_r=AQABOBqYBxvoqdBBaOesfpVBOp7vRSuZi7sZ627IzVLIGhA" class="buy-btn">Buy Now</a>
+                <button class="cart-btn">Add to Cart</button>
+ 
+            </div>
+
+            <div class="product-box">
+                <img src="https://clubjerseys.in/wp-content/uploads/2023/10/f6bede9e.webp">
+                <div class="product-name">FC Barcelona Away Jersey</div>
+                <div class="product-price">₹1099</div>
+                <a href="https://msretro.com/checkouts/cn/hWN6ADY0FrccNP516hzxl1RU/en-in?_r=AQABOBqYBxvoqdBBaOesfpVBOp7vRSuZi7sZ627IzVLIGhA" class="buy-btn">Buy Now</a>
+                <button class="cart-btn">Add to Cart</button>
+
+            </div>
+
+            <div class="product-box">
+                <img src="https://www.copycatz.in/wp-content/uploads/2022/08/argentina-world-cup-2022-football-jersey.webp">
+                <div class="product-name">Argentina Home Jersey</div>
+                <div class="product-price">₹899</div>
+                <a href="https://msretro.com/checkouts/cn/hWN6ADY0FrccNP516hzxl1RU/en-in?_r=AQABOBqYBxvoqdBBaOesfpVBOp7vRSuZi7sZ627IzVLIGhA" class="buy-btn">Buy Now</a>
+                <button class="cart-btn">Add to Cart</button>
+
+            </div>
+
+            <div class="product-box">
+                <img src="https://static.nike.com/a/images/f_auto/dpr_3.0,cs_srgb/h_500,c_limit/0d233ef0-95fe-41b2-818f-acfa299c4773/the-new-portugal-football-football-jersey.jpg">
+                <div class="product-name">Portugal Away Jersey</div>
+                <div class="product-price">₹999</div>
+                <a href="https://msretro.com/checkouts/cn/hWN6ADY0FrccNP516hzxl1RU/en-in?_r=AQABOBqYBxvoqdBBaOesfpVBOp7vRSuZi7sZ627IzVLIGhA" class="buy-btn">Buy Now</a>
+                <button class="cart-btn">Add to Cart</button>
+
+            </div>
+
+            <div class="product-box">
+                <img src="https://topfootball.in/wp-content/uploads/2024/11/Retro-2002-Brazil-Soccer-Jersey-Home-4.jpg">
+                <div class="product-name">Brazil Home Jersey</div>
+                <div class="product-price">₹1199</div>
+                <a href="https://msretro.com/checkouts/cn/hWN6ADY0FrccNP516hzxl1RU/en-in?_r=AQABOBqYBxvoqdBBaOesfpVBOp7vRSuZi7sZ627IzVLIGhA" class="buy-btn">Buy Now</a>
+                <button class="cart-btn">Add to Cart</button>
+
+            </div>
+
+            <div class="product-box">
+                <img src="https://fulltimestore.in/cdn/shop/files/4a33d20d.jpg?v=1689717877">
+                <div class="product-name">AC Milan Home Jersey</div>
+                <div class="product-price">₹1099</div>
+                <a href="https://msretro.com/checkouts/cn/hWN6ADY0FrccNP516hzxl1RU/en-in?_r=AQABOBqYBxvoqdBBaOesfpVBOp7vRSuZi7sZ627IzVLIGhA" class="buy-btn">Buy Now</a>
+                <button class="cart-btn">Add to Cart</button>
+
+            </div>
+
+            <div class="product-box">
+                <img src="https://topfootball.in/wp-content/uploads/2025/05/Manchester-city-home-25-26-jersey.jpg">
+                <div class="product-name">Manchester City Home Jersey</div>
+                <div class="product-price">₹999</div>
+                <a href="https://msretro.com/checkouts/cn/hWN6ADY0FrccNP516hzxl1RU/en-in?_r=AQABOBqYBxvoqdBBaOesfpVBOp7vRSuZi7sZ627IzVLIGhA" class="buy-btn">Buy Now</a>
+                <button class="cart-btn">Add to Cart</button>
+
+            </div>
+
+        </div>
+        
+
+    </section>
+
+
+    <!-- ABOUT PAGE -->
+    <section id="about">
+        <h2>About Us</h2>
+
+        <img class="about-img" src="https://www.mancunianmatters.co.uk/wp-content/uploads/2024/09/CFS_shirt-rack-970x605.jpeg">
+
+        <p style="font-size: 16px; line-height: 1.6;">
+    Welcome to <strong>Jersey Junction</strong> — the ultimate hub for football fans, collectors, and jersey enthusiasts.
+    We specialize in delivering <strong>premium-quality football jerseys</strong> that combine comfort, durability,
+    and stunning visual detail. Whether you're cheering for your favorite team, growing your personal jersey collection,
+    or searching for the perfect gift for a football lover, we are committed to providing apparel that exceeds
+    your expectations.
+    <br><br>
+
+    At Jersey Junction, every jersey is designed with meticulous attention to detail. We use
+    <strong>high-precision embroidery, breathable moisture-wicking fabrics, and long-lasting digital print technology</strong>
+    to ensure that our products not only look incredible but also stand the test of time. Our jerseys are crafted to match
+    official team aesthetics — bringing you closer to your favorite clubs and iconic players.
+    <br><br>
+
+    Our quality promise includes:
+    <br>
+    ✔ <strong>Superior comfort</strong> for daily wear or matches  
+    ✔ <strong>Match-quality fabric</strong> with reinforced stitching  
+    ✔ <strong>Fade-resistant colors</strong> and crisp detailing  
+    ✔ <strong>Lightweight & breathable material</strong> for all-day performance  
+    ✔ <strong>Accurate team designs</strong> inspired by global football culture  
+    <br><br>
+
+    We believe a jersey is more than clothing — it's identity, passion, and pride.  
+    From legendary clubs to fan-favorite players, each piece in our collection is crafted to celebrate the spirit of football.
+    <br><br>
+
+    Whether you’re a loyal supporter, a weekend player, or a dedicated jersey collector,
+    <strong>Jersey Junction</strong> is here to bring you stylish, durable, and affordable football jerseys that make you feel part of the game.
+    Explore our store, express your passion, and wear your team colors with pride.
+</p>
+    </section>
+
+    <!-- FAQ PAGE -->
+    <section id="faq">
+        <h2>Frequently Asked Questions</h2>
+
+        <div class="faq-item">
+        <h3>1. How Do I Place an Order?</h3>
+        <p>
+            Ordering from Jersey Junction is simple and fast:
+            <br><br>
+            1️⃣ Go to the **Shop** page and browse our football jersey collection.<br>
+            2️⃣ Select your favorite jersey and choose the correct **size** (S, M, L, XL, XXL).<br>
+            3️⃣ Click **Buy Now** or **Add to Cart**.<br>
+            4️⃣ Enter your shipping address, contact details, and preferred payment method.<br>
+            5️⃣ Confirm your order — you will receive an order ID and confirmation message instantly.
+            <br><br>
+            If you face any issue during checkout, feel free to contact our support team.
+        </p>
+    </div>
+
+    <div class="faq-item">
+        <h3>2. What Payment Methods Do You Accept?</h3>
+        <p>
+            We support a wide range of secure and fast payment options:
+            <br><br>
+            ✔ UPI (Google Pay, PhonePe, Paytm)<br>
+            ✔ Debit & Credit Cards<br>
+            ✔ Net Banking<br>
+            ✔ Wallets (Paytm Wallet, Amazon Pay, etc.)<br><br>
+            All transactions are processed through encrypted and verified payment gateways ensuring **100% safe checkout**.
+        </p>
+    </div>
+
+    <div class="faq-item">
+        <h3>3. How Long Does Shipping Take?</h3>
+        <p>
+            Your order is processed and packed within **2–4 working days**.
+            <br><br>
+            📦 **Delivery Timeline:**  
+            • Metro Cities: 4–6 days  
+            • Other Cities: 5–8 days  
+            • Remote Areas: 7–10 days  
+            <br><br>
+            Once shipped, you will receive a **tracking link** to follow your package in real-time.
+        </p>
+    </div>
+
+    <div class="faq-item">
+        <h3>4. What Is Your Return & Refund Policy?</h3>
+        <p>
+            We offer a **7-day return policy** for damaged, defective, or incorrect products.
+            <br><br>
+            ✔ If the jersey you received has defects  
+            ✔ If you received the wrong team/player  
+            ✔ If the size delivered is different from what you ordered  
+            <br><br>
+            You can request a return or replacement. Refunds are processed within **2–5 business days** after we receive the returned product.
+        </p>
+    </div>
+
+    <div class="faq-item">
+        <h3>5. Can I Exchange My Jersey for a Different Size?</h3>
+        <p>
+            Yes! If the size doesn’t fit, you can request a **size exchange** within 7 days of delivery.
+            <br><br>
+            The jersey must be:
+            <br>
+            ✔ Unworn  
+            ✔ Unwashed  
+            ✔ With original tags  
+            ✔ In its original packaging  
+        </p>
+    </div>
+
+    <div class="faq-item">
+        <h3>6. Are Your Jerseys Original?</h3>
+        <p>
+            We offer **premium-quality jerseys** made with:
+            <br><br>
+            ✔ High-detail embroidery  
+            ✔ Breathable match-quality fabric  
+            ✔ Long-lasting print  
+            ✔ High-accuracy club/player design  
+            <br><br>
+            They are not official licensed merchandise, but they closely resemble the original team kits with excellent craftsmanship.
+        </p>
+    </div>
+
+    <div class="faq-item">
+        <h3>7. How Do I Know My Size?</h3>
+        <p>
+            Each product page includes a **detailed size chart**.  
+            We recommend checking chest width, shoulder width, and length before ordering.
+            <br><br>
+            If you’re unsure, contact us and we’ll help you pick the perfect fit.
+        </p>
+    </div>
+
+    <div class="faq-item">
+        <h3>8. What About My Privacy?</h3>
+        <p>
+            Your privacy is extremely important to us.  
+            All personal data — name, address, phone number, email — is encrypted and used **only** for order processing and delivery.  
+            We never share, sell, or misuse customer data.
+        </p>
+    </div>
+
+    <div class="faq-item">
+        <h3>9. How Can I Contact Support?</h3>
+        <p>
+            You can reach us anytime through:
+            <br><br>
+            📧 Email: support@jerseyjunction.com<br>
+            📞 Phone/WhatsApp: +91-XXXXXXXXXX<br>
+            📝 Contact Form on the Contact page  
+            <br><br>
+            We usually respond within **2–4 hours**.
+        </p>
+    </div>
+
+    <div class="faq-item">
+        <h3>10. Do You Offer Cash on Delivery?</h3>
+        <p>
+            COD is available in selected locations with a small additional fee.  
+            To check COD availability, enter your pincode on the Checkout page.
+        </p>
+    </div>
+    </section>
+
+    <!-- CONTACT PAGE -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+
+        <form style="display:flex; flex-direction:column; gap:12px; margin-top:20px;">
+
+            <input type="text" placeholder="Your Name" required
+                style="padding:10px; border-radius:6px; border:1px solid #bbb; font-size:15px;">
+
+            <input type="email" placeholder="Your Email" required
+                style="padding:10px; border-radius:6px; border:1px solid #bbb; font-size:15px;">
+
+            <input type="text" placeholder="Contact Number" required
+                style="padding:10px; border-radius:6px; border:1px solid #bbb; font-size:15px;">
+
+            <input type="text" placeholder="Address" required
+                style="padding:10px; border-radius:6px; border:1px solid #bbb; font-size:15px;">
+
+            <textarea placeholder="Your Feedback" rows="4" required
+                style="padding:10px; border-radius:6px; border:1px solid #bbb; font-size:15px;"></textarea>
+
+            <button type="submit"
+                style="padding:12px; background:#8a5e58; color:white; border:none; border-radius:6px;
+                       font-size:16px; cursor:pointer;">
+                Submit
+            </button>
+
+        </form>
+    </section>
+
+    <!-- LOGIN PAGE -->
+    <section id="login">
+        <h2>Login</h2>
+
+        <div id="login-box">
+            <input id="login-user" type="text" placeholder="Enter Username">
+            <input id="login-pass" type="password" placeholder="Enter Password">
+
+            <button onclick="doLogin()">Login</button>
+        </div>
+    </section>
+
+    <!-- PROFILE PAGE -->
+    <section id="profile">
+        <h2>Your Profile</h2>
+
+        <div id="profile-box">
+            <img src="https://cdn-icons-png.flaticon.com/512/3177/3177440.png">
+            <h3 id="profileName">Guest</h3>
+            <p>Welcome to Jersey Junction!</p>
+        </div>
+    </section>
+
+
+
+    <div class="footer">© 2025 JERSEY JUNCTION SHOP.</div>
+
+
+<!-- <-- ------------------- JAVASCRIPT -------------------- --> 
+
+
+</body>
+</html>
